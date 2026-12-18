@@ -1,0 +1,10 @@
+# Example for a locally managed named tunnel. Fill in your existing tunnel ID and credentials file.
+# For a dashboard-managed tunnel, add a published route to http://127.0.0.1:5080 instead.
+tunnel: REPLACE_WITH_YOUR_TUNNEL_ID
+credentials-file: C:/Users/YOUR_WINDOWS_USER/.cloudflared/REPLACE_WITH_YOUR_TUNNEL_ID.json
+ingress:
+  - hostname: chatmcp.cuscen.link
+    service: http://127.0.0.1:5080
+    originRequest:
+      httpHostHeader: chatmcp.cuscen.link
+  - service: http_status:404

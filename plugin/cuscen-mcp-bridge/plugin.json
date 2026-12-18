@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cuscen-mcp-bridge",
+  "version": "0.1.0",
+  "description": "Connect a private Telegram chat to ChatGPT through the Cuscen MCP Bridge, authenticated with Auth0.",
+  "author": { "name": "Cuscen" },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cuscen MCP Bridge",
+        "shortDescription": "Chat with Telegram",
+        "longDescription": "Check your linked Telegram chat, set up user-requested monitoring, and reply to incoming Telegram messages through the Cuscen MCP Bridge. Requires Auth0 login and a configured private Telegram chat.",
+        "developerName": "Cuscen",
+        "category": "Communication",
+        "capabilities": [],
+        "defaultPrompt": "Check whether my Telegram chat is linked.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

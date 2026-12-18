@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "cuscen-bridge": {
+      "type": "streamable-http",
+      "url": "https://chatmcp.cuscen.link/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "provided",
+              "clientId": "REPLACE_WITH_PUBLIC_AUTH0_CLIENT_ID",
+              "tokenEndpointAuthMethod": "none"
+            },
+            "baseScopes": ["bridge:access"],
+            "defaultScopes": ["bridge:access"],
+            "oidcEnabled": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TelegramChatGptBridge/TelegramChatGptBridge.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TelegramChatGptBridge.Tests/TelegramChatGptBridge.Tests.csproj" />
+  </Folder>
+</Solution>
